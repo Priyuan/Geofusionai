@@ -1,0 +1,49 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+ENV/
+
+# Large files - NEVER COMMIT
+*.tif
+*.tiff
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.log
+*.gz
+*.zip
+*.tar
+*.7z
+*.exe
+*.dll
+*.so
+
+# Output directories
+output/
+visualizations/
+results/
+data/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+publish_geofusionai/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
