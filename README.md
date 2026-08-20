@@ -11,7 +11,7 @@ An advanced open-source Python software for processing Sentinel-2 Level-1C satel
 - **Advanced Visualization**: RGB composites, spectral plots, classification maps, and comprehensive reports
 - **Export Options**: GeoTIFF, NetCDF, and NumPy formats
 - **Command-line Interface**: Easy to use CLI for batch processing
-- **Research Ready**: Designed for publication in top conferences (IGARSS, CVPR, IEEE TGRS)
+
 
 ## Installation
 
