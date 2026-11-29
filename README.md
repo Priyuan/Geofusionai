@@ -17,7 +17,7 @@ An advanced open-source Python software for processing Sentinel-2 Level-1C satel
 
 ### From Source
 ```bash
-git clone https://github.com/yourusername/sentinel2-processor.git
-cd sentinel2-processor
+git clone https://github.com/Priyuan/Geofusional.git
+cd Geofusional
 pip install -r requirements.txt
 python setup.py install
