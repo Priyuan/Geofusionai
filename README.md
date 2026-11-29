@@ -13,7 +13,7 @@ GeoFusionAI loads a Sentinel-2 Level-1C `.SAFE` product and produces True-Color,
 
 ## Dashboard
 
-![GeoFusionAI pipeline dashboard](assets/fig3_dashboard.jpg)
+![GeoFusionAI pipeline dashboard](fig3_dashboard.jpg)
 
 *Pipeline dashboard for the coastal Odisha tile (24 May 2026): true colour, NDVI, cloud probability, predicted score, prediction vs heuristic target, and score distribution. Agreement is measured against the heuristic target, not independent ground truth.*
 
@@ -21,9 +21,9 @@ Key numbers: 29,241 patches, 86.8% cloud-flagged (≥ 40% cloud probability), mo
 
 ## Video guide
 
-![Video guide preview](assets/demo_preview.gif)
+![Video guide preview](demo_preview.gif)
 
-▶ [Watch the full video guide](assets/demo.mp4)
+▶ [Watch the full video guide](demo.mp4)
 
 The video shows how to:
 1. Launch the app and paste the path to your `.SAFE` folder.
